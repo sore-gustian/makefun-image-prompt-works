@@ -1,4 +1,6 @@
 [![make.fun](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
+[![rank](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/sore-gustian/makefun-image-prompt-works/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/leaderboard)
+[![reward](https://make.fun/badge/u-jackxyz72-one-image-prompt-that-always-works-5bffd438/sore-gustian/makefun-image-prompt-works/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-image-prompt-that-always-works-5bffd438)
 
 # Raking Light, Frayed Corner
 
